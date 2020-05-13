@@ -26,8 +26,3 @@ source-of-truth*.
  * Decouple modles of data/state/etc. from view layers in software (MVC, etc.)
  * Representing views as relations on top of tables in databases
  * Tags for posts on social sites, etc.; or for files in filesystems
-
-#### Relevant links
-* Bootstrapped using [Create React App](https://github.com/facebook/create-react-app).
-* Leverages/built on top of [outline/rich-markdown-editor](https://github.com/outline/rich-markdown-editor) which itself
-is built on top of [Prosemirror](https://prosemirror.net/).
