@@ -15,8 +15,9 @@ source-of-truth*.
 *annotations* that describe how to represent the given block in an associated view.
     * The resulting views with respect to the distinct tagged annotation names/titles contain only the blocks associated
     (tagged) with the respective view name/title.
-    * This *paradigm* reduces *duplication* of pieces of the same content across various files.
-
+    * This *paradigm:*
+        * reduces *duplication* of pieces of the same content across various files.
+        * acts as an api for views to query for tagged pieces of information from docs.
 #### Example use cases
 * Project details doc/wiki -> PSA \| slidedeck \| published wiki \| ...
 * Project plan -> roadmap \| sprint/tasks board \| backlog list \| ...
