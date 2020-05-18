@@ -11,6 +11,9 @@ Some info here from Create-React-App bootstrapped docs: https://github.com/ca-sh
 
 Based on https://gist.github.com/vre2h/da9db3733c238c174d13670fb77c1f1a
 
+### Development
+.github/CODEOWNERS file ... I forget what exactly being an owner gets you.
+
 ### Relevant links
 * Bootstrapped using [Create React App](https://github.com/facebook/create-react-app), configured to include Redux integration.
 * Leverages/built on top of [outline/rich-markdown-editor](https://github.com/outline/rich-markdown-editor) which itself is built on top of [Prosemirror](https://prosemirror.net/).
