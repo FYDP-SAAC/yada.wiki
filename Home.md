@@ -1,4 +1,4 @@
-## [Yada - Yet another docs app](https://ca-shen98.github.io/yada)
+## [Yada - Yet another docs app](https://fydp-saac.github.io/yada)
 ^ link to hosted demo version - the docs are stored in browser window's local storage so data will be lost from deleting cookies.
 
 **[TLDR] the idea:** a unique/novel paradigm for content management of knowledge bases where individual lines ("blocks") can be tagged with (possibly multiple) annotations to describe how to represent the respective piece of information within separate views of a given doc acting as the single source-of-truth..
