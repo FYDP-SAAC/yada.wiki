@@ -4,7 +4,7 @@
 ### Run locally (at localhost:3000)
 * yarn start
 
-Some info here from Create-React-App bootstrapped docs: https://github.com/ca-shen98/yada/blob/master/README_bootstrapping.md
+Some info here from Create-React-App bootstrapped docs: https://github.com/fydp-saac/yada/blob/master/README_bootstrapping.md
 
 ### Deploy (to ca-shen98.github.io/yada)
 * yarn deploy
