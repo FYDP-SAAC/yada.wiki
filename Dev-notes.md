@@ -15,7 +15,8 @@ Based on https://gist.github.com/vre2h/da9db3733c238c174d13670fb77c1f1a
 .github/CODEOWNERS file ... I forget what exactly being an owner gets you.
 
 ### Local Editor
-* yarn add path/to/local/rich-markdown-editor or change in package.json
+* yarn build in the rich-markdown-editor repo/root
+* yarn add path/to/local/rich-markdown-editor or change in package.json in the yada repo/root
 * (yarn install? if changed package json instead of yarn add)
 * (yarn upgrade rich-markdown-editor? to make sure no "multiple versions" issue if needed)
 
