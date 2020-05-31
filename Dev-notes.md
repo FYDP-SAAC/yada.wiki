@@ -1,6 +1,11 @@
 ### Prerequisites (Dev Env)
 * brew? -> yarn
 
+Note: use yarn instead of npm
+yarn add = npm install
+yarn install = ...
+yarn upgrade = ...
+
 ### Run locally (at localhost:3000)
 * yarn start
 
