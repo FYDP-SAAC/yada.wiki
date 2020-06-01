@@ -9,7 +9,7 @@
 * yarn start
 
 ### Local Editor
-* remove react (and react-dom?) from devdependencies in rich-markdown-editor package.json ... (to run example in the repo, if desired, install these locally (use npm install --no-save, not through its package.json; they are already specified as peerdependencies)
+* remove react (and react-dom?) from devdependencies in rich-markdown-editor package.json ... (to run example in the repo, if desired, add them back in)
 * yarn build in the rich-markdown-editor repo/root
 * yarn add path/to/local/rich-markdown-editor or change in package.json in the yada repo/root
 * (yarn install? if changed package json instead of yarn add)
