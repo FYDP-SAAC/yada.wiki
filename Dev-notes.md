@@ -1,6 +1,8 @@
 ### Prerequisites (Dev Env)
 * brew? -> yarn
 
+* yaas needs python3 and flask and ...
+
 ### Development
 * .github/CODEOWNERS file ... I forget what exactly being an owner gets you.
 * maybe set upstream of rich-markdown-editor to outline/rich-markdown-editor
